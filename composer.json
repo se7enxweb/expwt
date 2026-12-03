@@ -21,6 +21,7 @@
         "se7enxweb/ezwt": "*"
     },
     "extra": {
+        "exponential": { "status": "supported" },
         "exponential-extension-name": "expwt",
         "ezpublish-legacy-extension-name": "expwt"
     }
